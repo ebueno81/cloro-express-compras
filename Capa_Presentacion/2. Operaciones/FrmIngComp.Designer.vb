@@ -810,7 +810,7 @@ Partial Class FrmIngComp
         '
         'BtnDoc
         '
-        Me.BtnDoc.BackColor = System.Drawing.Color.FromArgb(CType(CType(192, Byte), Integer), CType(CType(64, Byte), Integer), CType(CType(0, Byte), Integer))
+        Me.BtnDoc.BackColor = System.Drawing.Color.Navy
         Me.BtnDoc.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         Me.BtnDoc.Font = New System.Drawing.Font("Tahoma", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.BtnDoc.ForeColor = System.Drawing.Color.Yellow
